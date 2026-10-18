@@ -51,24 +51,6 @@ I enjoy learning by doing, exploring new technologies, and finding solutions to 
 
 ---
 
-## 🎓 SENAI | Education
-
-### Completed Modules | Módulos Concluídos
-
-- ✅ Programming Logic | Lógica de Programação
-- ✅ UI/UX Fundamentals | Fundamentos de UI/UX
-- ✅ Hardware and Software Architecture | Arquitetura de Hardware e Software
-- ✅ Versionamento e Colaboração | Version Control and Collaboration
-
-### 📚 Currently Learning | Estudando Atualmente
-
-- HTML, CSS and JavaScript
-- API consumption, HTTP and JSON
-- Front-end development
-- Python fundamentals
-
----
-
 ## 🌎 Languages | Idiomas
 
 - 🇧🇷 **Portuguese:** Native | Nativo
