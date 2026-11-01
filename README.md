@@ -54,7 +54,7 @@ I enjoy learning by doing, exploring new technologies, and finding solutions to 
 ## 🌎 Languages | Idiomas
 
 - 🇧🇷 **Portuguese:** Native | Nativo
-- 🇺🇸 **English:** Intermediate | Intermediário
+- 🇺🇸 **English:** Advanced | Avançado
 - 🇪🇸 **Spanish:** Intermediate | Intermediário
 
 ---
