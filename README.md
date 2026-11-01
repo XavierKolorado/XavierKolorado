@@ -1,11 +1,10 @@
-
-<div align="center">
+ <div align="center">
 
 # XavierKolorado
 
 ### 💻 Web Development | Desenvolvimento Web
 
-Building digital experiences, one project at a time.
+Building digital experiences, one project at a time.  
 Construindo experiências digitais, um projeto de cada vez.
 
 [![GitHub](https://img.shields.io/badge/GitHub-XavierKolorado-181717?style=for-the-badge&logo=github)](https://github.com/XavierKolorado)
@@ -18,19 +17,19 @@ Construindo experiências digitais, um projeto de cada vez.
 
 🇧🇷 **Português**
 
-Sou estudante de Tecnologia da Informação no SENAI e desenvolvedor em formação, sempre buscando aprender coisas novas e transformar conhecimento em projetos reais.
+Sou estudante de Tecnologia da Informação no SENAI e desenvolvedor em formação, interessado em criar soluções digitais e transformar conhecimento em projetos reais.
 
-Atualmente, desenvolvo sites e landing pages utilizando HTML, CSS e JavaScript. Também estudo consumo de APIs e Python em nível iniciante. Utilizo ferramentas como Git, GitHub, VS Code e Claude para desenvolver projetos e aprimorar minhas habilidades.
+Atualmente, trabalho com desenvolvimento web, criando sites e landing pages com HTML, CSS e JavaScript. Também estudo Next.js, Node.js, Python e SQL, além de integração com APIs REST, manipulação de JSON e autenticação de APIs.
 
-Gosto de aprender na prática, explorar novas tecnologias e encontrar soluções para problemas reais. Meu objetivo é continuar evoluindo como desenvolvedor e transformar ideias em experiências digitais funcionais e bem construídas.
+Utilizo ferramentas como Git, GitHub, VS Code e Claude no meu processo de desenvolvimento. Gosto de aprender na prática, explorar novas tecnologias e aprimorar minhas habilidades por meio de projetos.
 
 🇺🇸 **English**
 
-I'm an Information Technology student at SENAI and an aspiring developer, always looking to learn new things and turn knowledge into real projects.
+I'm an Information Technology student at SENAI and an aspiring developer interested in building digital solutions and turning knowledge into real-world projects.
 
-I build websites and landing pages using HTML, CSS, and JavaScript. I'm also studying API consumption and Python at a beginner level. I use tools like Git, GitHub, VS Code, and Claude to develop projects and improve my skills.
+I currently work with web development, creating websites and landing pages using HTML, CSS, and JavaScript. I'm also learning Next.js, Node.js, Python, and SQL, as well as REST API integration, JSON handling, and API authentication.
 
-I enjoy learning by doing, exploring new technologies, and finding solutions to real-world problems. My goal is to keep growing as a developer and turn ideas into functional, well-crafted digital experiences.
+I use tools like Git, GitHub, VS Code, and Claude in my development workflow. I enjoy learning by doing, exploring new technologies, and improving my skills through practical projects.
 
 ---
 
@@ -38,10 +37,23 @@ I enjoy learning by doing, exploring new technologies, and finding solutions to 
 
 <div align="center">
 
+**Frontend**
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+
+**Backend & Data**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)
+
+**Tools & Workflow**
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
@@ -79,9 +91,9 @@ Landing page desenvolvida para apresentar serviços de marketing e ajudar na cap
 
 ### 🚰 Mater Comércio de Mangueiras e LTDA.
 
-Website developed for a shop in Rio Grande - RS
+Website developed for a business specializing in hoses and industrial supplies in Rio Grande, RS.
 
-Site desenvolvido para uma loja em Rio Grande - RS
+Site desenvolvido para uma empresa especializada em mangueiras e suprimentos industriais em Rio Grande, RS.
 
 🔗 **[Visit website | Acessar site](https://www.matermangueiras.com.br/)**
 
@@ -91,9 +103,9 @@ Site desenvolvido para uma loja em Rio Grande - RS
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=XavierKolorado&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=XavierKolorado&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=XavierKolorado&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=XavierKolorado&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 
 </div>
 
