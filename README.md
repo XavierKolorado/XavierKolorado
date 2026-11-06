@@ -73,6 +73,14 @@ I use tools like Git, GitHub, VS Code, and Claude in my development workflow. I 
 
 ## 🚀 Featured Projects | Projetos em Destaque
 
+### 💻 Xavier Dev — Personal Portfolio
+
+My personal portfolio showcasing my skills, projects, and experience in web development.
+
+Meu portfólio pessoal, apresentando minhas habilidades, projetos e experiência em desenvolvimento web.
+
+🔗 **[Visit portfolio | Acessar portfólio](https://xavier-dev.vercel.app/)**
+
 ### 🎉 Rita Festas
 
 Website developed for a party decoration business.
@@ -96,7 +104,6 @@ Website developed for a business specializing in hoses and industrial supplies i
 Site desenvolvido para uma empresa especializada em mangueiras e suprimentos industriais em Rio Grande, RS.
 
 🔗 **[Visit website | Acessar site](https://www.matermangueiras.com.br/)**
-
 ---
 
 ## 📊 GitHub Statistics | Estatísticas do GitHub
