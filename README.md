@@ -75,7 +75,7 @@ A service discovery and online scheduling platform currently under development. 
 
 Plataforma SaaS em desenvolvimento para conectar clientes a empresas e profissionais por meio de catálogos de serviços, agendamentos online e ferramentas de gestão.
 
-🔗 **[View repository | Acessar repositório](https://github.com/XavierKolorado/SaaS---AgendaMAP)**
+🔗 **[View platform | Acessar plataforma](https://agendamap.agendamap.workers.dev)**
 
 ### 🎓 Curso Renato — Web Platform
 
