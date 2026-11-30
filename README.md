@@ -2,10 +2,10 @@
 
 # XavierKolorado
 
-### 💻 Web Development | Desenvolvimento Web
+### 💻 Web Developer | Desenvolvedor Web
 
-Building digital experiences, one project at a time.  
-Construindo experiências digitais, um projeto de cada vez.
+Building digital experiences and turning ideas into real-world solutions.  
+Construindo experiências digitais e transformando ideias em soluções reais.
 
 [![GitHub](https://img.shields.io/badge/GitHub-XavierKolorado-181717?style=for-the-badge&logo=github)](https://github.com/XavierKolorado)
 
@@ -17,19 +17,23 @@ Construindo experiências digitais, um projeto de cada vez.
 
 🇧🇷 **Português**
 
-Sou estudante de Tecnologia da Informação no SENAI e desenvolvedor em formação, interessado em criar soluções digitais e transformar conhecimento em projetos reais.
+Sou estudante de Tecnologia da Informação no SENAI e desenvolvedor web. Trabalho na criação de sites, landing pages e soluções digitais, buscando transformar ideias em produtos funcionais e experiências bem construídas.
 
-Atualmente, trabalho com desenvolvimento web, criando sites e landing pages com HTML, CSS e JavaScript. Também estudo Next.js, Node.js, Python e SQL, além de integração com APIs REST, manipulação de JSON e autenticação de APIs.
+Tenho experiência prática com HTML, CSS e JavaScript, além de trabalhar com Next.js e explorar tecnologias de desenvolvimento backend, bancos de dados e integração com APIs.
 
-Utilizo ferramentas como Git, GitHub, VS Code e Claude no meu processo de desenvolvimento. Gosto de aprender na prática, explorar novas tecnologias e aprimorar minhas habilidades por meio de projetos.
+Atualmente, também desenvolvo projetos próprios, incluindo o **AgendaMap**, uma plataforma SaaS voltada à descoberta de serviços e agendamentos online.
+
+Utilizo ferramentas como Git, GitHub, VS Code e assistentes de IA no meu fluxo de desenvolvimento. Acredito no aprendizado contínuo e na evolução por meio de projetos reais.
 
 🇺🇸 **English**
 
-I'm an Information Technology student at SENAI and an aspiring developer interested in building digital solutions and turning knowledge into real-world projects.
+I'm an Information Technology student at SENAI and a web developer. I work on websites, landing pages, and digital solutions, turning ideas into functional products and well-crafted experiences.
 
-I currently work with web development, creating websites and landing pages using HTML, CSS, and JavaScript. I'm also learning Next.js, Node.js, Python, and SQL, as well as REST API integration, JSON handling, and API authentication.
+I have hands-on experience with HTML, CSS, and JavaScript, while also working with Next.js and exploring backend development, databases, and API integration.
 
-I use tools like Git, GitHub, VS Code, and Claude in my development workflow. I enjoy learning by doing, exploring new technologies, and improving my skills through practical projects.
+I'm currently building personal projects, including **AgendaMap**, a SaaS platform focused on service discovery and online scheduling.
+
+I use tools like Git, GitHub, VS Code, and AI assistants in my development workflow. I believe in continuous learning and improving through real-world projects.
 
 ---
 
@@ -46,8 +50,8 @@ I use tools like Git, GitHub, VS Code, and Claude in my development workflow. I 
 
 **Backend & Data**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)
@@ -63,15 +67,23 @@ I use tools like Git, GitHub, VS Code, and Claude in my development workflow. I 
 
 ---
 
-## 🌎 Languages | Idiomas
-
-- 🇧🇷 **Portuguese:** Native | Nativo
-- 🇺🇸 **English:** Advanced | Avançado
-- 🇪🇸 **Spanish:** Intermediate | Intermediário
-
----
-
 ## 🚀 Featured Projects | Projetos em Destaque
+
+### 🗓️ AgendaMap — SaaS Platform
+
+A service discovery and online scheduling platform currently under development. Designed to connect customers with local businesses through service catalogs, online bookings, and business management tools.
+
+Plataforma SaaS em desenvolvimento para conectar clientes a empresas e profissionais por meio de catálogos de serviços, agendamentos online e ferramentas de gestão.
+
+🔗 **[View repository | Acessar repositório](https://github.com/XavierKolorado/SaaS---AgendaMAP)**
+
+### 🎓 Curso Renato — Web Platform
+
+A web platform developed as a demonstration project, focused on online courses and educational services.
+
+Plataforma web demonstrativa desenvolvida com foco em cursos online e serviços educacionais.
+
+🔗 **[Visit website | Acessar site](https://curso-renato-igreja.vercel.app/)**
 
 ### 💻 Xavier Dev — Personal Portfolio
 
@@ -104,6 +116,15 @@ Website developed for a business specializing in hoses and industrial supplies i
 Site desenvolvido para uma empresa especializada em mangueiras e suprimentos industriais em Rio Grande, RS.
 
 🔗 **[Visit website | Acessar site](https://www.matermangueiras.com.br/)**
+
+---
+
+## 🌎 Languages | Idiomas
+
+- 🇧🇷 **Portuguese:** Native | Nativo
+- 🇺🇸 **English:** Advanced | Avançado
+- 🇪🇸 **Spanish:** Intermediate | Intermediário
+
 ---
 
 ## 📊 GitHub Statistics | Estatísticas do GitHub
