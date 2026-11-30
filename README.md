@@ -21,7 +21,7 @@ Sou estudante de Tecnologia da Informação no SENAI e desenvolvedor web. Trabal
 
 Tenho experiência prática com HTML, CSS e JavaScript, além de trabalhar com Next.js e explorar tecnologias de desenvolvimento backend, bancos de dados e integração com APIs.
 
-Atualmente, também desenvolvo projetos próprios, incluindo o **AgendaMap**, uma plataforma SaaS voltada à descoberta de serviços e agendamentos online.
+Atualmente, também desenvolvo projetos próprios, incluindo o **AgendaMap**, uma plataforma SaaS voltada à descoberta de serviços e agendamentos online, já desenvolvida e publicada.
 
 Utilizo ferramentas como Git, GitHub, VS Code e assistentes de IA no meu fluxo de desenvolvimento. Acredito no aprendizado contínuo e na evolução por meio de projetos reais.
 
@@ -31,7 +31,7 @@ I'm an Information Technology student at SENAI and a web developer. I work on we
 
 I have hands-on experience with HTML, CSS, and JavaScript, while also working with Next.js and exploring backend development, databases, and API integration.
 
-I'm currently building personal projects, including **AgendaMap**, a SaaS platform focused on service discovery and online scheduling.
+I'm also building personal projects, including **AgendaMap**, a SaaS platform focused on service discovery and online scheduling, already developed and deployed.
 
 I use tools like Git, GitHub, VS Code, and AI assistants in my development workflow. I believe in continuous learning and improving through real-world projects.
 
@@ -71,11 +71,15 @@ I use tools like Git, GitHub, VS Code, and AI assistants in my development workf
 
 ### 🗓️ AgendaMap — SaaS Platform
 
-A service discovery and online scheduling platform currently under development. Designed to connect customers with local businesses through service catalogs, online bookings, and business management tools.
+A fully developed and deployed SaaS platform for service discovery and online scheduling. Connects customers with local businesses and independent professionals through service catalogs, online bookings, and business management tools.
 
-Plataforma SaaS em desenvolvimento para conectar clientes a empresas e profissionais por meio de catálogos de serviços, agendamentos online e ferramentas de gestão.
+Plataforma SaaS desenvolvida e publicada para conectar clientes a empresas e profissionais autônomos por meio de catálogos de serviços, agendamentos online e ferramentas de gestão.
 
-🔗 **[View platform | Acessar plataforma](https://agendamap.agendamap.workers.dev)**
+<sub>Deployed on Cloudflare Workers. Custom domain configuration pending.</sub>
+
+🔗 **[Visit platform | Acessar plataforma](https://agendamap.agendamap.workers.dev/)**
+
+🔗 **[View repository | Acessar repositório](https://github.com/XavierKolorado/SaaS---AgendaMAP)**
 
 ### 🎓 Curso Renato — Web Platform
 
